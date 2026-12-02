@@ -53,3 +53,7 @@ The dashboard helps stakeholders understand financial performance, compare regio
 **Om Shivalkar**
 
 Data Analyst | Power BI | Excel | SQL | Python
+
+## 📊 Dashboard Preview
+
+![Project Management Dashboard](project-management-dashboard.png)
